@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container"></div>
+    <!-- ---------------------------------------------------- -->
+    <div class="correct">Correct: <span id="correct">0</span></div>
+    <!-- -----------------------------------------------------------  -->
+    <div class="wrong">Worng: <span class="incorrect">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="scoreboard">Score: <span id="score">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="lpm">Correct LPM: <span id="lpm">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="time">Time in min: <span id="time">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="actual">Actual LPM: <span id="actual">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="wpm">WPM: <span id="wpm">0</span></div>
+    <!-- --------------------------------------------------------------- -->
+    <div class="select">
+      <select name="words" id="select">
+        <option value="select" class="option">Select Options</option>
+        <option value="vocabulary" class="option">vocabulary</option>
+        <option value="lower" class="option">Lower Case</option>
+        <option value="python" class="option">Python</option>
+        <option value="javaScript" class="option">JavaScript</option>
+        <option value="cpp" class="option">cpp / c++</option>
+      </select>
+    </div>
+    <img
+      src="../image/172536_reload_icon.png"
+      class="reload"
+      alt=""
+      onclick="location.reload()"
+    />
+    <img src="../image/reload.svg" alt="" class="speak" />
+    <!-- ---------------------------------------------------- -->
+    <div class="gameover">
+      <h1>Game Over</h1>
+      <div class="btn-contain">
+        <button onclick="location.reload()">Restart</button>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
